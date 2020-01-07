@@ -1,3 +1,7 @@
+# MVP List
+
+OpenTable Clone is an application that allows users to setup restaurants, make reservations, and provide reviews on their dining experience after their reservations.
+
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, login, logout, guest(demo) account
