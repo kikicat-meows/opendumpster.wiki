@@ -3,17 +3,15 @@
 | col | data type | details |
 |----------|----------|--------------------|
 | `id` | integer | not null, primary key|
-| `username` | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
-| `first_name` | string | not null |
-| `last_name` | string | not null |
+| `fname` | string | not null |
+| `lname` | string | not null |
 | `phone` | integer | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `add_index :users, :username, unique: true`
 * `add_index :users, :email, unique: true`
 * `add_index :users, :session_token, unique: true`
 * `has_many :owned_restaurants`
