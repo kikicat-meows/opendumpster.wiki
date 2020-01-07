@@ -1,9 +1,9 @@
 ## Base Structure
-* **Root**
-    * **App**
-        * **NavBar**
-        * **Main**: react components go here
-        * **Footer**
+* **`Root`**
+    * **`App`**
+        * **`NavBar`**
+        * **`Main`**: react components go here
+        * **`Footer`**
 
 ## Dynamic React Components
 * `/` : Splash & Random Restaurants in Carousel format
