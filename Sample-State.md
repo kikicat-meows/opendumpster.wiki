@@ -115,7 +115,7 @@ Sample State:
   },
 
   errors: {
-    signup: ["Username has already been taken", "Email has already been taken"],
+    signup: ["Username has already been taken", "Email has already been taken", "Phone number must be at least 9 digits long"],
     login: ["Invalid credentials"],
     reservations: ["Reservations cannot be made for the past"]
     reviews: ["You have not yet dined at the restaurant, please only provide a review after your reservation"]
