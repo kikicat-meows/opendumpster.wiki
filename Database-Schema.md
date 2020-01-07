@@ -7,7 +7,7 @@
 | `email` | string | not null, indexed, unique |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
-| `phone` | string | not null |
+| `phone` | integer | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique|
 | `created_at` | datetime | not null |
@@ -30,7 +30,7 @@
 | `name` | string | not null, indexed |
 | `address` | string | not null |
 | `city_id` | integer | not null, foreign key, indexed |
-| `phone` | string | not null |
+| `phone` | integer | not null |
 | `website` | string | not null |
 | `description` | text | optional |
 | `owner_id` | integer | not null, foreign key, indexed |
