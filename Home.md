@@ -1,3 +1,5 @@
+[Live App](https://opendumpster.herokuapp.com/#/)
+
 Welcome to OpenDumpster, an OpenTable clone that will allow users to search for restaurants by name, city and cuisine type, make a reservation, and leave a review on their experience. (Please note that a higher rating means the experience was more dumpster level unlike the actual App). The application will eventually introduce features to allow Restauranteurs to add their new ventures.
 
 # OpenDumpster Design Documents
