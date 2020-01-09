@@ -2,14 +2,14 @@
 
 Welcome to OpenDumpster, an OpenTable clone that will allow users to search for restaurants by name, city and cuisine type, make a reservation, and leave a review on their experience. (Please note that a higher rating means the experience was more dumpster level unlike the actual App). The application will eventually introduce features to allow Restauranteurs to add their new ventures.
 
-## 1. Hosting on Heroku
+## 1. Hosting on Heroku (0.5 days)
 
-## 2. New account creation, login, logout, guest(demo) account **(1/8/2019)**
+## 2. New account creation, login, logout, guest(demo) account (1/7/2019 - 1/8/2019)
 * Users can sign up, login, logout
 * Certain features are not usable unless logged in
 * Setup guest account button for demo purposes
 
-## 3. Search restaurants (3 days)
+## 3. Search restaurants (1/9/2019 - 1/13/2019)
 
 * Setup state to allow users to switch their default cities; on the homepage, it'll simply update the display text, but on the search result pages it'll dispatch a new search to fetch the restaurants in the new city.
 * Users can search restaurants by name, cuisines, cities (login not required)
@@ -46,4 +46,5 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 ## BONUS:
 ### 1. Users can create a new restaurant (and become owner of the restaurant)
 ### 2. Restaurant owners can update information
+### 3. Users can add additional information on their profile page (add phone, address columns)
 
