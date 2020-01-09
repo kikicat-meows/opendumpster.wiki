@@ -25,9 +25,9 @@
 |----------|----------|--------------------|
 | `id` | integer | not null, primary key|
 | `name` | string | not null, indexed |
+| `city` | string | not null, indexed |
 | `address` | string | not null |
-| `city_id` | integer | not null, foreign key, indexed |
-| `phone` | integer | not null |
+| `phone` | string | not null |
 | `website` | string | not null |
 | `description` | text | optional |
 | `owner_id` | integer | not null, foreign key, indexed |
@@ -37,7 +37,7 @@
 * `add_index :restaurants, :name`
 * `add_index :restaurants, :city_id`
 * `add_index :restaurants, :owner_id`
-* `belongs_to :city`
+* `add_index :restaurants, :city`
 * `belongs_to :owner (referencing user table primary key)`
 * `has_many :reservations`
 * `has_many :favorites`
@@ -59,19 +59,6 @@
 
 * `add_index :cuisines, :type`
 * `belongs_to :restaurant`
-
-# `cities`
-
-| col | data type | details |
-|----------|----------|--------------------|
-| `id` | integer | not null, primary key|
-| `name` | string | not null, indexed |
-| `country` | string | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-* `add_index, :cities, :name`
-* `has_many :restaurants`
 
 # `reservations`
 
