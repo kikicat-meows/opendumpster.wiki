@@ -44,7 +44,8 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 * Add bonus features
 
 ## BONUS:
-### 1. Users can create a new restaurant (and become owner of the restaurant)
-### 2. Restaurant owners can update information
-### 3. Users can add additional information on their profile page (add phone, address columns)
+#### 1. Users can create a new restaurant (and become owner of the restaurant)
+#### 2. Restaurant owners can update information
+#### 3. Users can add additional information on their profile page (add phone, address columns)
+#### 4. Refactor SCSS code according to DRY principles
 
