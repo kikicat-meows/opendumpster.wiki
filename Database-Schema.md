@@ -52,11 +52,11 @@
 | col | data type | details |
 |----------|----------|--------------------|
 | `id` | integer | not null, primary key|
-| `location` | string | not null, indexed |
+| `name` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `add_index :cities, :location`
+* `add_index :cities, :name`
 * `has_many :restaurants`
 
 # `cuisines`
