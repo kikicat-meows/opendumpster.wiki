@@ -37,7 +37,6 @@
 * `add_index :restaurants, :name`
 * `add_index :restaurants, :city_id`
 * `add_index :restaurants, :owner_id`
-* `add_index :restaurants, :city`
 * `belongs_to :owner (referencing user table primary key)`
 * `belongs_to :city`
 * `has_many :reservations`
