@@ -100,8 +100,7 @@
 |----------|----------|--------------------|
 | `id` | integer | not null, primary key |
 | `day` | string | not null, indexed | 
-| `start_time` | datetime | not null |
-| `end_time` | datetime | not null |
+| `start_time` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
