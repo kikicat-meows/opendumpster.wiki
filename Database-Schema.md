@@ -78,8 +78,7 @@
 |----------|----------|--------------------|
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key, indexed |
-| `restaurant_id` | integer | not null, foreign key, indexed |
-| `timeslot_id` | integer | not null, foreign key, indexed |
+| `restaurant_reservation_limit_id` | integer | not null, foreign key, indexed |
 | `date` | datetime | not null, indexed |
 | `seats` | integer | not null |
 | `cancellation` | boolean | not null, default to false |
@@ -87,12 +86,10 @@
 | `updated_at` | datetime | not null |
 
 * `add_index :reservations, :user_id`
-* `add_index :reservations, :restaurant_id`
-* `add_index :reservations, :timeslot_id`
+* `add_index :reservations, :restaurant_reservation_limit_id`
 * `add_index :reservations, :date`
-* `belongs_to :timeslot`
 * `belongs_to :user`
-* `belongs_to :restaurant`
+* `belongs_to :restaurant_reservation_limit`
 
 # `timeslots`
 
@@ -124,7 +121,7 @@
 * `belongs_to :restaurant`
 * `belongs_to :timeslot`
 
-# `reservation_capacities`
+# `restaurant_reservation_limits`
 
 | col | data type | details |
 |----------|----------|--------------------|
@@ -135,7 +132,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `add_index :reservation_capacities, :restaurant_id`
+* `add_index :reservation_capacities, [:restaurant_id, :timeslot_id], unique: true`
 * `add_index :reservation_capacities, :timeslot_id`
 * `belongs_to :restaurant`
 * `belongs_to :timeslot`
