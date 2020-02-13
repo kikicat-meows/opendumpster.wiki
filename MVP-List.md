@@ -17,19 +17,19 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 * Restaurants have individual show page
 * Styling / debugging, UX improvements
 
-## 4. Rating/Reviews (2 days)
+## 4. Reservations (2 days)
+
+* Users can make reservations based on date, time, party size for specific restaurants
+* Users must be logged in to make a reservation
+* Users can view and update or cancel their existing reservations (Update on User Page?)
+* Styling / debugging, UX improvements
+
+## 5. Rating/Reviews (2 days)
 
 * Users can rate restaurants that they had previous reservations at
 * Users must be logged in to rate a restaurant
 * Ratings for each category based on scale of 1 to 5
 * Average ratings for each restaurant that has reviews are displayed on restaurant show page
-* Styling / debugging, UX improvements
-
-## 5. Reservations (2 days)
-
-* Users can make reservations based on date, time, party size for specific restaurants
-* Users must be logged in to make a reservation
-* Users can view and update or cancel their existing reservations (Update on User Page?)
 * Styling / debugging, UX improvements
 
 ## 6. Favorites
