@@ -34,7 +34,7 @@ Note that reservations will not be deleted, but instead will be updated to "canc
 ### `reviews`
 * `GET /api/restaurants/:restaurant_id/reviews` - return all reviews of a specific restaurant
 * `POST /api/reviews` - create a new review
-* `PATCH /api/reviews/:id` - edit an existing revied
+* `PATCH /api/reviews/:id` - edit an existing review
 * `DELETE /api/reviews/:id` - delete an existing review
 
 ### `favorites`
