@@ -28,7 +28,7 @@
 | `city_id` | integer | not null, foreign key, indexed |
 | `address` | string | not null |
 | `phone` | string | not null |
-| `website` | string | not null |
+| `website` | string | optional |
 | `description` | text | optional |
 | `owner_id` | integer | not null, foreign key, indexed |
 | `created_at` | datetime | not null |
@@ -45,7 +45,6 @@
 * `has_many :reviews`
 * `has_many :cuisines`
 * `has_many :operation_hours`
-* `has_many :reservation_capacities`
 
 # `cities`
 
@@ -64,12 +63,12 @@
 | col | data type | details |
 |----------|----------|--------------------|
 | `id` | integer | not null, primary key|
-| `type` | string | not null, indexed |
+| `name` | string | not null, indexed |
 | `restaurant_id` | integer | not null, foreign key, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `add_index :cuisines, :type`
+* `add_index :cuisines, :name`
 * `belongs_to :restaurant`
 
 # `reservations`
@@ -78,18 +77,21 @@
 |----------|----------|--------------------|
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key, indexed |
-| `restaurant_timeslot_capacity_id` | integer | not null, foreign key, indexed |
-| `date` | datetime | not null, indexed |
+| `restaurant_id` | integer | not null, foreign key, indexed |
+| `timeslot_id` | integer | not null, foreign key |
+| `date` | datetime | not null |
 | `seats` | integer | not null |
 | `cancellation` | boolean | not null, default to false |
+| `confirm` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `add_index :reservations, :user_id`
-* `add_index :reservations, :restaurant_timeslot_capacity_id`
-* `add_index :reservations, :date`
+* `add_index :reservations, :restaurant_id`
+* `add_index :reservations, :confirm`
 * `belongs_to :user`
-* `belongs_to :restaurant_timeslot_capacity`
+* `belongs_to :restaurant`
+* `belongs_to :timeslot`
 
 # `timeslots`
 
@@ -104,7 +106,6 @@
 * `add_index :timeslots, :day`
 * `has_many :reservations`
 * `has_many :operation_hours`
-* `has_many :reservation_capacities`
 
 # `operation_hours`
 
@@ -113,27 +114,12 @@
 | `id` | integer | not null, primary key |
 | `restaurant_id` | integer | not null, foreign key, indexed |
 | `timeslot_id` | integer | not null, foreign key, indexed |
+| `capacity` | integer | not null, default: 20 |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `add_index :operation_hours, :restaurant_id`
 * `add_index :operation_hours, :timeslot_id`
-* `belongs_to :restaurant`
-* `belongs_to :timeslot`
-
-# `restaurant_timeslot_capacities`
-
-| col | data type | details |
-|----------|----------|--------------------|
-| `id` | integer | not null, primary key |
-| `restaurant_id` | integer | not null, foreign key, indexed |
-| `timeslot_id` | integer | not null, foreign key, indexed |
-| `capacity` | integer | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-* `add_index :restaurant_timeslot_capacities, [:restaurant_id, :timeslot_id], unique: true`
-* `add_index :restaurant_timeslot_capacities, :timeslot_id`
 * `belongs_to :restaurant`
 * `belongs_to :timeslot`
 
