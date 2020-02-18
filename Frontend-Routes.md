@@ -7,13 +7,17 @@
 
 ## Dynamic React Components
 * `/` : Splash & Random Restaurants in Carousel format
-* `/login` : SessionForm, default Protected Pages redirects here
-* `/signup` : NewUserForm
-* `/search` : SearchBar, Filters, Search Results (General Search)
+* `/restaurants/:restaurantId` : Restaurant Show Page
+* `/restaurants` : Restaurant Search Index
+* `/reservations/:reservationId` : Reservation Show Page
+* `/reservations/new` : Confirm New Reservation Form
+* `/reservations/change` : Confirm Updated Reservation Form
+* `/my/profile` : User Reservations Page
+* `/my/favorites` : User Favorite Restaurants Page
+* `/my/profile/edit` : Edit Account Information Page
 * `/cuisines/:cuisineId` : List Restaurants by Cuisines
 * `/cities/:cityId` : List Restaurants by Cities
-* `/restaurants/:restaurantId` : Restaurant Show Page
-* `/reservations/` : Reservation Index
-* `/reservations/:reservationsId/edit` : Reservation Edit Form
-* `/:userId/` : User Profile, Reservation History, Link to Favorite Restaurants
-* `/:userId/favorites` : CurrentUser's Favorite Restaurants
+* `/denied` : Permission Denied Page - for invalid actions
+* `/error` : 404 Catch All
+
+
