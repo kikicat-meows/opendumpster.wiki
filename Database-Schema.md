@@ -144,16 +144,13 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key, indexed |
 | `restaurant_id` | integer | not null, foreign key, indexed |
-| `overall_rating` | integer | not null |
-| `food_rating` | integer | not null |
-| `service_rating` | integer | not null |
-| `ambiance_rating` | integer | not null |
+| `rating` | integer | not null |
 | `comment` | text | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 
-* `add_index :reviews, :user_id`
+* `add_index :reviews, [:user_id, :restaurant_id], unique: true`
 * `add_index :reviews, :restaurant_id`
 * `belongs_to :user`
 * `belongs_to :restaurant`
