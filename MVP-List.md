@@ -12,7 +12,7 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 ## 3. Search & Display Restaurants (1/9/2019 - 1/13/2019)
 
 * Users can search restaurants by name, cuisines, cities (login not required), specifying the date, seats required, and time frame
-* Index Search will return all available restaurants (or those that matches the keyword specified) that has any timeslots available on the specified date. The middle timeslot will correspond to the requested time, the two previous time slots will be for the first two timeslots with available seats prior to the requested time, while the two latter time slots are for the first available after the requested time
+* Index search will return all available restaurants (or those that matches the keyword specified) that has any timeslots available on the specified date. The middle timeslot will correspond to the requested time, the two previous time slots will be for the first two timeslots with available seats prior to the requested time, while the two latter time slots are for the first available after the requested time
 * Ensure cities / cuisines with no existing seeded restaurants display search error properly (ie "There are no restaurants currently listed for this category / city, please check back later!")
 * Restaurants have individual show page
 * Restaurant show pages can search for timeslots available by date, seats, and time for that specific restaurant; if no timeslots are available at all on the date requested, will return message to choose another date.
