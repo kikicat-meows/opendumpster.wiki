@@ -9,24 +9,30 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 * Certain features are not usable unless logged in
 * Setup guest account button for demo purposes
 
-## 3. Search restaurants (1/9/2019 - 1/13/2019)
+## 3. Search & Display Restaurants (1/9/2019 - 1/13/2019)
 
-* Setup state to allow users to switch their default cities; on the homepage, it'll simply update the display text, but on the search result pages it'll dispatch a new search to fetch the restaurants in the new city.
-* Users can search restaurants by name, cuisines, cities (login not required)
+* Users can search restaurants by name, cuisines, cities (login not required), specifying the date, seats required, and time frame
+* Index Search will return all available restaurants (or those that matches the keyword specified) that has any timeslots available on the specified date. The middle timeslot will correspond to the requested time, the two previous time slots will be for the first two timeslots with available seats prior to the requested time, while the two latter time slots are for the first available after the requested time
 * Ensure cities / cuisines with no existing seeded restaurants display search error properly (ie "There are no restaurants currently listed for this category / city, please check back later!")
 * Restaurants have individual show page
+* Restaurant show pages can search for timeslots available by date, seats, and time for that specific restaurant; if no timeslots are available at all on the date requested, will return message to choose another date.
 * Styling / debugging, UX improvements
 
 ## 4. Reservations (2 days)
 
-* Users can make reservations based on date, time, party size for specific restaurants
+* Users can make reservations based on date, time, party size for specific restaurants by simply clicking on the button with the timeslot after search returns result.
+* Users will be redirected to a booking confirmation page, where the data is already rendered, and users can simply call create reservation by clicking the submit button.
 * Users must be logged in to make a reservation
-* Users can view and update or cancel their existing reservations (Update on User Page?)
+* Users can view and update or cancel their existing reservations on the reservation show page.
+* Reservation show page will render a time slot search so users can change their reservation, upon selection of timeslot, users will be directed to a confirm update page.
+* Only users that are the owner of the reservation can cancel / update. Other users attempting to make changes will be re-directed to a permission denied page instead.
+* ***Eventually, the show page will not render for non reservation owners, they will instead be redirected to a permission denied page or the home page.
 * Styling / debugging, UX improvements
 
 ## 5. Rating/Reviews (2 days)
 
 * Users can rate restaurants that they had previous reservations at
+* Users can only rate a restaurant once, but is free to edit their existing rating / reviews.
 * Users must be logged in to rate a restaurant
 * Ratings for each category based on scale of 1 to 5
 * Average ratings for each restaurant that has reviews are displayed on restaurant show page
@@ -44,8 +50,12 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 * Add bonus features
 
 ## BONUS:
-#### 1. Users can create a new restaurant (and become owner of the restaurant)
-#### 2. Restaurant owners can update information
-#### 3. Users can add additional information on their profile page (add phone, address columns)
-#### 4. Refactor SCSS code according to DRY principles
+#### 1. Add / Update additional information on account page
+#### 2. Implement Active storage to allow users to upload restaurant pictures, which will then be rendered in a photos category. Change existing placeholder restaurant icons to restaurant pictures in active storage.
+#### 3. Make a "larger party" private party page similar to OpenTable.
+#### 4. Add Google login / Facebook login functionalities.
+#### 5. Redesign frontend route for reservations to provide more security (maybe a layer of hashing so that the reservation route cannot be guessed by testing reservation ids).
+#### 6. Add filters on restaurant index search, and sorting mechanisms for both index search (by name, price, popularity) as well as reviews (by most recent, most reviews posted etc).
+#### 7. Users can create a new restaurant (and become owner of the restaurant)
+#### 8. Restaurant owners can update information
 
