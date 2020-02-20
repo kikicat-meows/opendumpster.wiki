@@ -52,10 +52,11 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 ## BONUS:
 #### 1. Add / Update additional information on account page
 #### 2. Implement Active storage to allow users to upload restaurant pictures, which will then be rendered in a photos category. Change existing placeholder restaurant icons to restaurant pictures in active storage.
-#### 3. Make a "larger party" private party page similar to OpenTable.
-#### 4. Add Google login / Facebook login functionalities.
-#### 5. Redesign frontend route for reservations to provide more security (maybe a layer of hashing so that the reservation route cannot be guessed by testing reservation ids).
-#### 6. Add filters on restaurant index search, and sorting mechanisms for both index search (by name, price, popularity) as well as reviews (by most recent, most reviews posted etc).
-#### 7. Users can create a new restaurant (and become owner of the restaurant)
-#### 8. Restaurant owners can update information
+#### 3. Add loading modal for more pleasing load cycle when requests are made.
+#### 4. Make a "larger party" private party page similar to OpenTable.
+#### 5. Add Google login / Facebook login functionalities.
+#### 6. Redesign frontend route for reservations to provide more security (maybe a layer of hashing so that the reservation route cannot be guessed by testing reservation ids).
+#### 7. Add filters on restaurant index search, and sorting mechanisms for both index search (by name, price, popularity) as well as reviews (by most recent, most reviews posted etc).
+#### 8. Users can create a new restaurant (and become owner of the restaurant)
+#### 9. Restaurant owners can update information
 
