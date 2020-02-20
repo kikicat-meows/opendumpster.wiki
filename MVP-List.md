@@ -5,7 +5,7 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 ## 1. Hosting on Heroku (0.5 days)
 
 ## 2. New account creation, login, logout, guest(demo) account (1/7/2019 - 1/8/2019)
-* Users can sign up, login, logout
+* Users can sign up, login, logout through modal
 * Certain features are not usable unless logged in
 * Setup guest account button for demo purposes
 
