@@ -34,8 +34,10 @@ Welcome to OpenDumpster, an OpenTable clone that will allow users to search for 
 * Users can rate restaurants that they had previous reservations at
 * Users can only rate a restaurant once, but is free to edit their existing rating / reviews.
 * Users must be logged in to rate a restaurant
+* If there is no current users logged in, the restaurant show page will display either a list of reviews, organized by most recent updated comments (or created), or text declaring that there are no reviews available.
+* If a user is logged in, the show page will display the create new review container (if the user has previously dined at the restaurant, and have not yet submitted a review), the user's review (if the user has already submitted a previous review), or the standard list of reviews (if the user have not yet dined at the restaurant, and therefore does not qualify to review).
 * Ratings for each category based on scale of 1 to 5
-* Average ratings for each restaurant that has reviews are displayed on restaurant show page
+* Average ratings for each restaurant that has reviews are displayed on restaurant show page and restaurant index page
 * Styling / debugging, UX improvements
 
 ## 6. Favorites
